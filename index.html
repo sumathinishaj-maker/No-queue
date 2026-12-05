@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediQueue - Hospital Queue Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏥 MediQueue</h1>
+        <p>Dynamic Hospital Patient Queue Management System</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <h2>Hospital Dashboard</h2>
+
+            <div class="stats">
+                <div class="card">
+                    <h3>Total Patients</h3>
+                    <p id="totalPatients">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Waiting Patients</h3>
+                    <p id="waitingPatients">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Patients Served</h3>
+                    <p id="servedPatients">0</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="patient-form">
+            <h2>Add Patient</h2>
+
+            <input type="text" id="patientName"
+                   placeholder="Enter patient name">
+
+            <input type="number" id="patientAge"
+                   placeholder="Enter patient age">
+
+            <select id="priority">
+                <option value="Normal">Normal</option>
+                <option value="High">High</option>
+            </select>
+
+            <button onclick="addPatient()">Add Patient</button>
+        </section>
+
+        <section class="queue">
+            <h2>Patient Queue</h2>
+            <div id="queueList">
+                No patients in the queue.
+            </div>
+
+            <button onclick="servePatient()">Serve Next Patient</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
